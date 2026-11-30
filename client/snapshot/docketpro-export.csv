@@ -1,0 +1,34 @@
+JobNo,Customer,Description,Qty,Stock,DueDate,Delivery,DeliveryAddress,PriceExGST,Status,Outwork,Contact
+27243,Wattle Theatre Co,Winter season flyers A5 (balance of order),2000,115 gloss,2026-06-19,COURIER,"14 Station St, Northcote VIC 3070",412.00,In production,N,d.farrow@wattletheatre.example
+28188,Brunswick Yoga Room,Timetable flyers A5,250,115 gloss,2026-11-06,PICKUP,,68.00,In production,N,hello@brunswickyogaroom.example
+28204,Merri Street Bakery,Loyalty cards 90x55,1000,350 silk,2026-11-11,VAN,"212 Merri St, Thornbury VIC 3071",145.00,In production,N,orders@merristreetbakery.example
+28207,Coburg Community Garden,Open day posters A3,80,170 silk,2026-11-12,PICKUP,,96.00,In production,N,volunteers@coburggarden.example
+28211,Studio Halloran,Client brochure A4 16pp,750,150 silk / 300 silk cover,2026-11-18,COURIER,"Level 2, 88 Smith St, Collingwood VIC 3066",2840.00,In production,Y,print@studiohalloran.example
+28214,Ostler Physio,Appointment cards 90x55,1000,350 silk,2026-11-16,COURIER,"3/41 High St, Preston VIC 3072",132.00,In production,N,admin@ostlerphysio.example
+28216,Brunswick Yoga Room,Timetable flyers A5,250,115 gloss,2026-11-13,PICKUP,,68.00,In production,N,hello@brunswickyogaroom.example
+28217,Preston Library Friends,Summer reading posters A3,60,170 silk,2026-11-13,PICKUP,,118.00,In production,N,friends@prestonlibraryfriends.example
+28219,Merri Creek Primary School,Fete flyers A5,1500,115 gloss,2026-11-13,VAN,"20 Creek Pde, Northcote VIC 3070 (front office)",238.00,In production,N,office@merricreekps.example
+28220,Reservoir Football Club,Season launch flyers A5,400,115 gloss,2026-11-16,PICKUP,,96.00,In production,N,secretary@reservoirfc.example
+28221,Wattle Theatre Co,Season posters A2,60,200 silk,2026-11-13,VAN,"14 Station St, Northcote VIC 3070",390.00,In production,N,d.farrow@wattletheatre.example
+28223,Little Corella Cafe,Coasters 95mm round,500,coaster board,2026-11-19,PICKUP,,310.00,In production,N,marco@littlecorella.example
+28224,Coburg Community Garden,Seed swap postcards A6,500,300 silk,2026-11-16,PICKUP,,124.00,In production,N,volunteers@coburggarden.example
+28225,Darebin Community Choir,Carols night programme A5 8pp,200,150 silk,2026-11-20,PICKUP,,264.00,In production,N,bev.mcallister@example.net
+28226,Harcourt & Lane Real Estate,Weekly property brochure A4 8pp,400,150 silk,2026-11-12,VAN,"455 High St, Northcote VIC 3070",520.00,In production,N,office@harcourtlane.example
+28227,Fairfield Kindergarten,Christmas concert programmes A5 4pp,120,150 silk,2026-11-16,VAN,"31 Wingrove St, Fairfield VIC 3078",142.00,In production,N,admin@fairfieldkinder.example
+28228,Thornbury Bowls Club,"Barefoot bowls flyers A5 (qty amended 11/11, was 500)",750,115 gloss,2026-11-16,PICKUP,,118.00,In production,N,secretary@thornburybowls.example
+28229,Kiln & Co Ceramics,Care cards A7,1000,300 uncoated,2026-11-20,PICKUP,,156.00,In production,N,hello@kilnandco.example
+28230,Preston Market Traders Assoc,Christmas trading hours posters A2,40,200 silk,2026-11-18,VAN,"Preston Market office, The Centreway, Preston VIC 3072",286.00,In production,N,admin@prestonmarkettraders.example
+28231,Merri Street Bakery,Christmas order forms A5,600,100 bond,2026-11-13,VAN,"212 Merri St, Thornbury VIC 3071",88.00,In production,N,orders@merristreetbakery.example
+28232,Northcote Uniting Church,Order of service A5 4pp,120,150 silk,2026-11-14,PICKUP,,148.00,In production,N,office@northcoteuc.example
+28233,Harcourt & Lane Real Estate,Just Sold letterbox cards DL,400,300 silk,2026-11-13,VAN,"455 High St, Northcote VIC 3070",176.00,In production,N,office@harcourtlane.example
+28234,Thornbury Vet Clinic,Puppy school flyers A5,300,115 gloss,2026-11-18,COURIER,"612 High St, Thornbury VIC 3071",84.00,In production,N,k.osei@thornburyvet.example
+28235,Fern Street Market,Stallholder map A3 folded to A5,400,115 gloss,2026-11-19,VAN,"Fern St Hall, 9 Fern St, Fairfield VIC 3078",342.00,In production,N,lucia@fernstreetmarket.example
+28237,Reservoir Football Club,Presentation night invites DL,180,300 silk,2026-11-19,PICKUP,,92.00,In production,N,secretary@reservoirfc.example
+28238,Little Corella Cafe,Summer drinks menu A4,300,200 textured,2026-11-13,PICKUP,,285.00,In production,N,marco@littlecorella.example
+28239,Kiln & Co Ceramics,Swing tags 55x90 drilled,2000,400 kraft,2026-11-16,PICKUP,,348.00,In production,N,hello@kilnandco.example
+28240,Studio Halloran,Business cards x4 names,1000,400 uncoated,2026-11-18,COURIER,"Level 2, 88 Smith St, Collingwood VIC 3066",260.00,In production,N,print@studiohalloran.example
+28241,Northbank Books,Winter reading cards A6,600,300 uncoated,2026-11-16,VAN,"118 Northbank Rd, Fairfield VIC 3078",214.00,In production,N,orders@northbankbooks.example
+28242,Fern Street Market,Market posters A3,150,170 silk,2026-11-13,VAN,"Fern St Hall, 9 Fern St, Fairfield VIC 3078",172.00,In production,N,lucia@fernstreetmarket.example
+28243,Wattle Theatre Co,Opening night programmes A5 12pp,500,150 silk,2026-11-13,VAN,"14 Station St, Northcote VIC 3070",640.00,In production,N,d.farrow@wattletheatre.example
+28244,Ostler Physio,Christmas closure postcards DL,1000,300 silk,2026-11-17,COURIER,"3/41 High St, Preston VIC 3072",198.00,In production,N,admin@ostlerphysio.example
+28245,Thornbury Vet Clinic,Vaccination reminder postcards A6,800,300 silk,2026-11-17,COURIER,"612 High St, Thornbury VIC 3071",164.00,In production,N,k.osei@thornburyvet.example
