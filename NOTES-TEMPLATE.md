@@ -1,6 +1,6 @@
 # Notes
 
-Copy this file to `NOTES.md` and fill it in. Two to three pages is plenty. Short and specific beats long, and a section can be three lines.
+Copy this file to `NOTES.md`. A few lines per section is enough.
 
 ## 1. How to run it
 
@@ -8,7 +8,7 @@ The commands to run your product from a fresh clone, anything we need installed 
 
 ## 2. What I heard
 
-The five to eight things from the client material that most shaped what you built. For each one, say where it comes from (for example `session 2, 00:41:10` or `board-export.csv, SP-242`). Say also whether it is something the client does today, something they asked for, your own idea, or something nobody has decided yet.
+The findings from the client material that most shaped what you built. For each one, say where it comes from (for example `session 2, 00:41:10` or `board-export.csv, SP-242`). Say also whether it is something the client does today, something they asked for, your own idea, or something nobody has decided yet.
 
 | What | Where it comes from | Does today, asked for, my idea, or undecided |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ The five to eight things from the client material that most shaped what you buil
 
 ## 3. What I built, for whom, and what it is worth
 
-What you chose to build first, who uses it, and why. Then your estimate of what it saves or protects in a year: the figures you used, where each one comes from, and which of them the client could check.
+What you built first, who uses it and why. Give one rough estimate of the time or cost it could save, using a figure the client can check. Say what you assumed.
 
 ## 4. What stays and what changes
 
@@ -36,11 +36,11 @@ What you changed, and how the job looks before and after.
 
 ## 8. How I built it
 
-- The language, framework and main libraries you chose, and why they are a safe choice for a team to maintain.
+- The language, framework and main libraries you chose, and why they suit the prototype.
 - How the code is organised, in a few lines.
 - The check or test you would trust most, and what it protects against.
 
 ## 9. How I used AI
 
 - Which tools you used, and for what.
-- At least one place where a tool was wrong or incomplete, and what you did about it.
+- One example of an output you verified, corrected or set aside, and what you did next.

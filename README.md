@@ -1,6 +1,6 @@
 # The Appliers Practical: Saltbush Print
 
-**Timebox: 2 to 3 hours, including a recording of about 5 minutes. Stop at three hours.** We mean it. A thin submission that you understand is worth more to us than a complete one that took a weekend. Unfinished edges are expected and give us something to talk about. Tell us in your notes how long you really spent.
+**Spend 2 to 3 hours, including a recording of about 5 minutes.** Wrap up at three hours. Aim for one small working flow you can explain. Loose ends are fine. Tell us roughly how long you spent.
 
 This exercise is a small version of what we do with every client. We sit with a business and learn how it runs today (Discover). We decide with them what to keep and what to change (Optimise). Then we put working software in front of the people who will use it, quickly, and let them tell us what is wrong with it (Apply).
 
@@ -22,25 +22,23 @@ Start with [`client/README.md`](client/README.md).
 ## What we are asking you to do
 
 1. **Work out what is going on.** Use the transcripts and the data to understand how a job moves through Saltbush Print, where it goes wrong, and what the people who work there need. They do not all agree with each other.
-2. **Decide what goes in version one.** You cannot fix the whole business in three hours and neither could we. What worries the client most is not hard to find. The judgement is in what you build first for it: the smallest piece of working software that would make a real difference to someone at Saltbush Print next week, what you leave for later, and what you do about the things the client has not decided. Be ready to say why, and what it is worth to them.
+2. **Decide what goes in version one.** Pick one part of Friday’s print handover where you can make a difference for someone at Saltbush Print. Explain why you chose it, what you’d leave for later, and how you’d handle any open decisions.
 3. **Build a first version** using the snapshot data. Someone at Saltbush Print should be able to take an action in it, and someone else should see the result.
 4. **Take the late call.** Once your first version works, open [`follow-up/late-call.md`](follow-up/late-call.md) and change your product in response. Spend about 20 minutes on it. How the news gets into your product, and who enters it, is yours to decide. If you saw it coming and your first version already copes with some of it, that is a good sign: show us, and say what tipped you off.
 5. **Record a playback** for the client and send us your work.
 
 The client told us several things that must not change. They are in the transcripts and the questionnaire. We expect your design to respect them, or to say clearly why it does not.
 
-Two practical points. Treat Thursday 12 November 2026 at 3:00 pm as "now"; that is when the snapshot was taken. And where the client has not yet decided a rule, we are looking at how your product shows the question to them, not at which answer you pick.
+Treat Thursday 12 November 2026 at 3:00 pm as the starting point. When a rule is still open, show how your product surfaces the question and say who you’d ask.
 
-## How we expect you to work
+## Using AI
 
-**Use AI. We do.** Nobody can read 35,000 words of transcript, design something and build it in three hours by hand, and the timebox assumes you will not try. Use whichever tools you like and as many as you like: one to digest the transcripts, another to write code, another to check your work. That is how we work on real engagements.
+**Use AI. We do.** We’ve allowed for AI in the three-hour timebox. Use the tools you like to work through the transcripts, build the prototype and check your work. Start with the material in `client/`, then bring in the late call once your first version works.
 
-Part of what we are assessing is how well you use those tools:
-
-- **You own everything you submit.** If an AI summary told you something about Saltbush Print, be ready to show us where in the transcript it came from. The transcripts are messy on purpose, and a confident summary of them can be wrong.
-- **We will read your code and its structure.** In the interview we will ask you to open it and walk us through how it is organised and why. Generated code that you cannot explain, or that nobody could maintain, counts against you.
-- **The stack is your choice, as long as it is common and well supported.** Use whatever language and framework you like. We do not need you to match ours. Pick something mainstream that another engineer could pick up tomorrow, with good documentation and a healthy community. Avoid anything obscure, abandoned or so new that you could not get help with it. Tell us in your notes what you chose and why.
-- **Tell us how you used AI.** Which tools, for what, and at least one place where you corrected or overruled what a tool gave you.
+- **Check what the client said.** If an AI summary shaped a decision, check it against the original material and note the timestamp or record. People remember things differently, and those details can change what you build.
+- **Build something you can walk us through.** We’ll open the code with you in the interview and ask how it’s organised, where the workflow decisions happen and why you built it that way. Keep it easy for another engineer to pick up.
+- **Choose a stack you’re comfortable with.** A common, well-supported language or framework is a good fit. Tell us what you chose and why.
+- **Tell us how you used AI.** In your notes, say which tools helped and what you used them for. Give one example of an output you verified, corrected or set aside, and what you did next.
 
 ## What to keep small
 
@@ -52,7 +50,7 @@ Part of what we are assessing is how well you use those tools:
 ## What a good three hours looks like
 
 - One flow that works end to end on Friday's list: someone records or decides something, and someone else sees the result.
-- The right answer on the jobs where getting it wrong would cost the client money.
+- A clear, evidence-backed decision for the jobs in your chosen flow, with any unresolved cases visible.
 - One automated check on the rule you think is riskiest.
 - Notes where each section is a few honest lines.
 - A single-take recording.
@@ -72,7 +70,7 @@ You will see more that you could build. Write it down under "What comes next" an
 
 1. **Your code**, as a private repository link or a zip. Work in your own copy of this repo.
 2. **A screen recording of about 5 minutes, with your voice.** One take is fine. Talk to Jo and her team as if they were on the call. Use your product on screen with their real jobs. Show them a job that can go ahead and one where somebody has to act. Tell them what you are keeping the same and what you are changing. Show what the late call changed. Finish by asking them one question whose answer would change what you build next. Any screen recorder is fine, your camera is optional, and you can send a link or a file.
-3. **`NOTES.md`**, two to three pages, using [`NOTES-TEMPLATE.md`](NOTES-TEMPLATE.md).
+3. **`NOTES.md`**, with a few lines for each section of [`NOTES-TEMPLATE.md`](NOTES-TEMPLATE.md).
 
 Send these to your hiring contact. Please keep your copy private and do not publish it.
 
@@ -82,8 +80,8 @@ Send these to your hiring contact. Please keep your copy private and do not publ
 | --- | --- |
 | Reading the client | You found what matters in a lot of noise, noticed where people disagree, and can point to where each claim comes from. |
 | Scoping | Your first version is small, useful to a named person, and respects what the client said must stay. You can say what it is worth using figures the client could check, and what you left out and why. |
-| Working software | A reviewer can run it, take an action and see the result change for someone else. It gives the right answer on the snapshot data. |
-| Code and tools | The structure is easy to follow, built on common tools, and you can explain every part of it. |
+| Working software | A reviewer can run it, take an action and see the result change for someone else. The result follows the supplied evidence and makes open decisions visible. |
+| Code and tools | Another engineer can follow the code, and you can explain the choices that shape the workflow. |
 | Handling change | The late call changed your product in a sensible, small way. |
 | Playback | Jo's team would recognise their own day in your recording and would know what you need from them next. You handle what people told us with the care you would on a real engagement. |
 
