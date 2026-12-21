@@ -57,10 +57,10 @@ Roughly, we'd expect 45 minutes reading and working out the jobs, an hour and a 
 
 ## What to send
 
-- Your code, as a link to a private repo or a zip
+- Your code, as a link to a private repo (ask us who to give access to) or a zip
 - The recording (any screen recorder, camera optional, one take is fine)
 - `NOTES.md`, using [the notes template](associate-fde-notes-template.md). A few lines per section.
-- Your AI log. An export of your main chat or agent sessions as they happened. If your tools won't export, paste your main prompts into `AI-LOG.md` with a line on what you did with each answer. Don't tidy it up, we're not marking the writing.
+- Your AI log. An export of your main chat or agent sessions as they happened. If your tools won't export, paste your main prompts into `AI-LOG.md` with a line on what you did with each answer. Don't tidy it up, we're not marking the writing. Do take out any passwords, API keys or anything personal.
 
 Send them to whoever sent you this.
 

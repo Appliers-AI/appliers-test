@@ -151,7 +151,7 @@ About this transcript: Recorded on a laptop on the desk and transcribed automati
 
 [00:12:46] Dev Patel: I can make it run more often if you want. I think. I'd have to remember how.
 
-[00:13:03] Ollie Tran (Appliers): Let's not touch it yet. But but can you send me last night's file?
+[00:13:03] Ollie Tran (Appliers): Let's not touch it yet. But can you send me last night's file?
 
 [00:13:09] Dev Patel: Yep.
 
@@ -183,7 +183,7 @@ About this transcript: Recorded on a laptop on the desk and transcribed automati
 
 [00:15:42] Nadia Rahman (Appliers): Which one was lying?
 
-[00:15:46] Tess Okafor: The five hundred. But but only because Shaz asked. Mel had already printed five hundred.
+[00:15:46] Tess Okafor: The five hundred. But only because Shaz asked. Mel had already printed five hundred.
 
 [00:15:55] Nadia Rahman (Appliers): So they ran another two fifty.
 
@@ -263,7 +263,7 @@ About this transcript: Recorded on a laptop on the desk and transcribed automati
 
 [00:22:25] Nadia Rahman (Appliers): So you're the approval.
 
-[00:22:29] Dev Patel: I'm the approval, on that job. And and two or three others like it, where it's the same thing every time with one bit changed.
+[00:22:29] Dev Patel: I'm the approval, on that job. And two or three others like it, where it's the same thing every time with one bit changed.
 
 [00:22:40] Nadia Rahman (Appliers): Does Jo know that's how it works?
 
@@ -275,7 +275,7 @@ About this transcript: Recorded on a laptop on the desk and transcribed automati
 
 [00:23:11] Tess Okafor: I don't think she's ever asked what D P means.
 
-[00:23:16] Nadia Rahman (Appliers): Okay. I'm not here to dob anybody in. But but she told us on Tuesday that only she can release a job without the customer's approval. And what you're describing is an arrangement where you do that every week, for good reasons, and it's worked for four years.
+[00:23:16] Nadia Rahman (Appliers): Okay. I'm not here to dob anybody in. But she told us on Tuesday that only she can release a job without the customer's approval. And what you're describing is an arrangement where you do that every week, for good reasons, and it's worked for four years.
 
 [00:23:36] Dev Patel: It's worked for four years bar once.
 
@@ -313,19 +313,19 @@ About this transcript: Recorded on a laptop on the desk and transcribed automati
 
 [00:25:58] Nadia Rahman (Appliers): Cam. Your turn. The docket lands in your tray. What do you do?
 
-[00:26:06] Cam Nguyen: Yeah, first thing, I make the folder. Dropbox, jobs, new folder, S P dash the number. And and inside it there's four folders, I've got a blank set I copy in. Supplied, working, proofs, press.
+[00:26:06] Cam Nguyen: Yeah, first thing, I make the folder. Dropbox, jobs, new folder, S P dash the number. And inside it there's four folders, I've got a blank set I copy in. Supplied, working, proofs, press.
 
 [00:26:19] Nadia Rahman (Appliers): Show me one.
 
-[00:26:43] Cam Nguyen: So so this is one from this week. Um, S P one eight nine. Supplied, that's what the customer sent. Um, in this case a Word document and three photos, which is how most things turn up.
+[00:26:43] Cam Nguyen: So this is one from this week. Um, S P one eight nine. Supplied, that's what the customer sent. Um, in this case a Word document and three photos, which is how most things turn up.
 
 [00:26:57] Nadia Rahman (Appliers): A Word document.
 
-[00:27:04] Cam Nguyen: You'd be amazed. Or a Canva link, or a photo of a flyer they liked. So so then working, that's my files. In design, mostly. Um, proofs is every proof PDF I've sent them. And press is the file Mel prints.
+[00:27:04] Cam Nguyen: You'd be amazed. Or a Canva link, or a photo of a flyer they liked. So then working, that's my files. In design, mostly. Um, proofs is every proof PDF I've sent them. And press is the file Mel prints.
 
 [00:27:20] Nadia Rahman (Appliers): Okay. And the names?
 
-[00:27:24] Cam Nguyen: Job number, dash, v, number. So the first proof is S P dash one eight nine dash v one dot PDF. They they ask for a change, I make v two. And so on.
+[00:27:24] Cam Nguyen: Job number, dash, v, number. So the first proof is S P dash one eight nine dash v one dot PDF. They ask for a change, I make v two. And so on.
 
 [00:27:40] Nadia Rahman (Appliers): Mm. Every change gets a new number?
 
@@ -345,7 +345,7 @@ About this transcript: Recorded on a laptop on the desk and transcribed automati
 
 [00:29:15] Nadia Rahman (Appliers): And menu was the one from before the prices changed.
 
-[00:29:23] Cam Nguyen: Menu was the old one. So v three had new dinner, old lunch. And and I've looked at that folder about fifty times since and I still feel sick.
+[00:29:23] Cam Nguyen: Menu was the old one. So v three had new dinner, old lunch. And I've looked at that folder about fifty times since and I still feel sick.
 
 [00:29:42] Nadia Rahman (Appliers): It's a very human mistake. I'd have opened the first one too.
 
@@ -369,7 +369,7 @@ About this transcript: Recorded on a laptop on the desk and transcribed automati
 
 [00:31:27] Ollie Tran (Appliers): Right. So the reliable thing is the attachment name, not the subject.
 
-[00:31:33] Cam Nguyen: The the attachment name's always right. That I'd stake my life on.
+[00:31:33] Cam Nguyen: The attachment name's always right. That I'd stake my life on.
 
 [00:31:41] Ollie Tran (Appliers): And do customers reply on the same thread?
 
@@ -393,7 +393,7 @@ About this transcript: Recorded on a laptop on the desk and transcribed automati
 
 [00:33:13] Cam Nguyen: Wedding invitations. It's always wedding invitations.
 
-[00:33:21] Nadia Rahman (Appliers): Okay. So so the customer's approved, however they've approved. Then you make the press file.
+[00:33:21] Nadia Rahman (Appliers): Okay. So the customer's approved, however they've approved. Then you make the press file.
 
 [00:33:30] Cam Nguyen: Um, then I make the press file. Which is the same artwork, but imposed. So, multiple up on the sheet, with the bleed and the crop marks, set up for whichever press. And I name it the same as the proof it came from, with press on the end. S P dash one eight nine dash v two dash press. And it goes in the press folder.
 
@@ -547,9 +547,9 @@ About this transcript: Recorded on a laptop on the desk and transcribed automati
 
 [00:46:25] Tess Okafor: Pip's great. She's careful. But she'd been here five months. She didn't know that when Bev from the choir says lovely, that's not an approval, that's just Bev. She didn't know the ceramics woman never approves by email. She didn't know that the theatre people change their minds after every rehearsal. All of that's in my head. None of that was in the four pages.
 
-[00:46:54] Cam Nguyen: Um, the July wedding invitations were that week.
+[00:46:54] Cam Nguyen: That was the week of the wedding invitations.
 
-[00:47:04] Tess Okafor: Um, the July wedding invitations were that week. The bride had emailed a correction to the date. To proofs. And it was sitting there under a reply from her mother that said they look beautiful. Pip saw they look beautiful and put yes.
+[00:47:04] Tess Okafor: The July wedding invitations were that week. The bride had emailed a correction to the date. To proofs. And it was sitting there under a reply from her mother that said they look beautiful. Pip saw they look beautiful and put yes.
 
 [00:47:24] Nadia Rahman (Appliers): And the correction was a separate email.
 
@@ -566,8 +566,6 @@ About this transcript: Recorded on a laptop on the desk and transcribed automati
 [00:48:29] Nadia Rahman (Appliers): No, but good on her. Okay, so two people on one job, the mother and the bride. Does that happen much, more than one person replying for the same customer?
 
 [00:48:42] Tess Okafor: All the time. Like, the theatre's got a producer and a marketing person and they don't always agree. The school's got the office and the parent who's actually running the fete. Harcourt and Lane's got an office manager who says just print it and agents who ring Dev about their own photo.
-
-[00:48:58] Nadia Rahman (Appliers): Yeah.
 
 [00:49:03] Dev Patel: Too soon.
 
@@ -639,7 +637,7 @@ About this transcript: Recorded on a laptop on the desk and transcribed automati
 
 [00:55:06] Ollie Tran (Appliers): So there's no history? If I wanted to know what was on the Board last Friday?
 
-[00:55:14] Tess Okafor: Google keeps versions, I think. I've never gone looking. But no, once it's gone it's gone, docket Pro's got the job, the Board hasn't.
+[00:55:14] Tess Okafor: Google keeps versions, I think. I've never gone looking. But no, once it's gone it's gone, Docket Pro's got the job, the Board hasn't.
 
 [00:55:24] Ollie Tran (Appliers): Okay.
 
@@ -681,7 +679,7 @@ About this transcript: Recorded on a laptop on the desk and transcribed automati
 
 [00:58:33] Tess Okafor: For me? Two things. They've clearly said print it. Approved, go ahead, all good to print, happy with that please proceed. And I can tell which file they mean. Either because they've named it, or because they've replied directly to the email that had it attached and nothing's been sent since.
 
-[00:58:54] Nadia Rahman (Appliers): And and nothing's been sent since. That's doing a lot of work.
+[00:58:54] Nadia Rahman (Appliers): And nothing's been sent since. That's doing a lot of work.
 
 [00:59:01] Tess Okafor: That's the bit I added after the menus. Before the menus I'd have said, they said yes.
 
@@ -703,7 +701,7 @@ About this transcript: Recorded on a laptop on the desk and transcribed automati
 
 [01:00:52] Nadia Rahman (Appliers): And on the Board, when someone says hold off, what changes?
 
-[01:01:01] Tess Okafor: Yeah, I turn it red and I put hold in the notes. But but the proof okay column still says yes, because I don't like deleting things I've typed. I should.
+[01:01:01] Tess Okafor: Yeah, I turn it red and I put hold in the notes. But the proof okay column still says yes, because I don't like deleting things I've typed. I should.
 
 [01:01:15] Nadia Rahman (Appliers): So it can say yes in one column and hold in another.
 
@@ -727,7 +725,7 @@ About this transcript: Recorded on a laptop on the desk and transcribed automati
 
 [01:03:03] Nadia Rahman (Appliers): And how does that get recorded?
 
-[01:03:09] Tess Okafor: In the notes. Fifty first, rest to follow. And and I write it on Mel's list in biro. The docket still says the full amount.
+[01:03:09] Tess Okafor: In the notes. Fifty first, rest to follow. And I write it on Mel's list in biro. The docket still says the full amount.
 
 [01:03:24] Nadia Rahman (Appliers): And the Board says yes.
 
@@ -831,7 +829,7 @@ About this transcript: Recorded on a laptop on the desk and transcribed automati
 
 [01:11:32] Nadia Rahman (Appliers): Dev, do you want to say it or shall I?
 
-[01:11:41] Dev Patel: I'll say it. Jo, Harcourt and Lane. Yeah, they don't approve their proofs. They never have. I check the prices and I say go. That's what yes D P means on the Board. Um, it's been like that since twenty twenty two. And and there's three other accounts like it.
+[01:11:41] Dev Patel: I'll say it. Jo, Harcourt and Lane. Yeah, they don't approve their proofs. They never have. I check the prices and I say go. That's what yes D P means on the Board. Um, it's been like that since twenty twenty two. And there's three other accounts like it.
 
 [01:12:00] Jo Marchetti: Okay.
 
