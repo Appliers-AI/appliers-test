@@ -37,7 +37,7 @@ About this transcript: Recorded on a laptop carried around a working press room 
 
 [00:02:10] Mel Kowalski: Go for it.
 
-[00:02:31] Nadia Rahman (Appliers): So so talk me through what I'm looking at. It's typed, and then there's handwriting all over it.
+[00:02:31] Nadia Rahman (Appliers): So talk me through what I'm looking at. It's typed, and then there's handwriting all over it.
 
 [00:02:39] Mel Kowalski: The typing's me. It's a Word thing, a table. Number down the side, that's the order, job. Customer. How many. Stock. Which press, B for big, S for small. And a notes column that's blank when I print it.
 
@@ -63,7 +63,7 @@ About this transcript: Recorded on a laptop carried around a working press room 
 
 [00:04:19] Nadia Rahman (Appliers): Right, when you can tell.
 
-[00:04:22] Mel Kowalski: The Board's got colours. See, Green's meant to be good. But I've had green ones that weren't, so.
+[00:04:22] Mel Kowalski: The Board's got colours. See, green's meant to be good. But I've had green ones that weren't, so.
 
 [00:04:32] Nadia Rahman (Appliers): Okay. And the handwriting?
 
@@ -75,13 +75,13 @@ About this transcript: Recorded on a laptop carried around a working press room 
 
 [00:04:58] Nadia Rahman (Appliers): And the black?
 
-[00:05:02] Mel Kowalski: Black's Ravi. If Tess tells him something after she's been round, or he's run one, he writes it on. See, done, R, five forty. So so he ran number one Friday night.
+[00:05:02] Mel Kowalski: Black's Ravi. If Tess tells him something after she's been round, or he's run one, he writes it on. See, done, R, five forty. So he ran number one Friday night.
 
 [00:05:16] Nadia Rahman (Appliers): And the red?
 
-[00:05:20] Mel Kowalski: Look, Red's me, this morning. Crossing them off.
+[00:05:20] Mel Kowalski: Look, red's me, this morning. Crossing them off.
 
-[00:05:25] Nadia Rahman (Appliers): So so this piece of paper has three people's writing on it, across about sixteen hours.
+[00:05:25] Nadia Rahman (Appliers): So this piece of paper has three people's writing on it, across about sixteen hours.
 
 [00:05:33] Mel Kowalski: And it's the only thing that's got all of it.
 
@@ -231,7 +231,7 @@ About this transcript: Recorded on a laptop carried around a working press room 
 
 [00:17:37] Mel Kowalski: This time of year? Two a week.
 
-[00:17:42] Nadia Rahman (Appliers): Okay. And and you said three reprints since winter. I asked Dev about August.
+[00:17:42] Nadia Rahman (Appliers): Okay. And you said three reprints since winter. I asked Dev about August.
 
 [00:17:49] Mel Kowalski: Did he tell you?
 
@@ -253,7 +253,7 @@ About this transcript: Recorded on a laptop carried around a working press room 
 
 [00:19:09] Nadia Rahman (Appliers): If you would. Just talk out loud.
 
-[00:19:44] Mel Kowalski: All right, so. Board. Look, sort by press date. Tomorrow, that gives me, one, two, three, nine jobs. And and there's two more with no press date that are due Wednesday, so they should be tomorrow, somebody's just not filled it in.
+[00:19:44] Mel Kowalski: All right, so. Board. Look, sort by press date. Tomorrow, that gives me, one, two, three, nine jobs. And there's two more with no press date that are due Wednesday, so they should be tomorrow, somebody's just not filled it in.
 
 [00:20:03] Nadia Rahman (Appliers): How do you know they should be tomorrow?
 
@@ -277,7 +277,7 @@ About this transcript: Recorded on a laptop carried around a working press room 
 
 [00:21:33] Mel Kowalski: Cam's tray, probably. Means the artwork's not done. So they're hopes. They go down the bottom.
 
-[00:21:44] Nadia Rahman (Appliers): But but they still go on.
+[00:21:44] Nadia Rahman (Appliers): But they still go on.
 
 [00:21:52] Mel Kowalski: Um, they still go on, or I forget about them and Dev's in here at eight asking where his job is.
 
@@ -313,11 +313,11 @@ About this transcript: Recorded on a laptop carried around a working press room 
 
 [00:24:12] Mel Kowalski: Yellows after the greens. Then the ones with no docket, and and I type it up. And that's the list.
 
-[00:24:27] Nadia Rahman (Appliers): And and how long did that take? When I'm not interrupting.
+[00:24:27] Nadia Rahman (Appliers): And how long did that take? When I'm not interrupting.
 
 [00:24:36] Mel Kowalski: Twenty minutes. Fifteen if the Board's been kept up.
 
-[00:24:42] Nadia Rahman (Appliers): So so twenty minutes of yours at quarter past two, forty minutes of Tess's at four, and then a phone call in the morning.
+[00:24:42] Nadia Rahman (Appliers): So twenty minutes of yours at quarter past two, forty minutes of Tess's at four, and then a phone call in the morning.
 
 [00:24:53] Mel Kowalski: And then I shuffle the whole thing anyway by half six.
 
@@ -353,7 +353,7 @@ About this transcript: Recorded on a laptop carried around a working press room 
 
 [00:26:56] Mel Kowalski: Well, recycling.
 
-[00:26:58] Nadia Rahman (Appliers): So so tomorrow, if somebody asks why did job such and such print on Monday when it was on hold.
+[00:26:58] Nadia Rahman (Appliers): So tomorrow, if somebody asks why did job such and such print on Monday when it was on hold.
 
 [00:27:07] Mel Kowalski: Then it's what I remember. And what Tess remembers, and we don't always remember the same.
 
@@ -391,7 +391,7 @@ About this transcript: Recorded on a laptop carried around a working press room 
 
 [00:29:56] Nadia Rahman (Appliers): And does that get to Mel?
 
-[00:30:06] Ravi Singh: If I remember, I write a bit more on it. Or I'll message Mel. But but Mel doesn't really read her messages till she's in the car.
+[00:30:06] Ravi Singh: If I remember, I write a bit more on it. Or I'll message Mel. But Mel doesn't really read her messages till she's in the car.
 
 [00:30:17] Mel Kowalski: I read them.
 
@@ -427,7 +427,7 @@ About this transcript: Recorded on a laptop carried around a working press room 
 
 [00:32:10] Ravi Singh: Once. That I know of, it was in, like, September. Flyers, two hundred, for a yoga place. It was ticked. It was a Thursday, so Tess had ticked it at three. I ran it at quarter past five. And the customer had emailed at ten to five with a different phone number.
 
-[00:32:32] Nadia Rahman (Appliers): So so the email arrived after the tick and before you printed.
+[00:32:32] Nadia Rahman (Appliers): So the email arrived after the tick and before you printed.
 
 [00:32:41] Ravi Singh: Yeah, twenty five minutes before. And I'm standing right here and I've got no way of knowing.
 
@@ -447,7 +447,7 @@ About this transcript: Recorded on a laptop carried around a working press room 
 
 [00:33:48] Nadia Rahman (Appliers): Tess is right. So let me ask it differently, at quarter past five, about to press go. What would you have needed to see?
 
-[00:34:03] Ravi Singh: Uh, just, has anything come in. I I don't need to read it. I just need something that says, this one was fine at three and there's been an email since. Then I'd leave it. I'd do a different one.
+[00:34:03] Ravi Singh: Uh, just, has anything come in. I don't need to read it. I just need something that says, this one was fine at three and there's been an email since. Then I'd leave it. I'd do a different one.
 
 [00:34:23] Nadia Rahman (Appliers): That's almost word for word what Tess said she wanted.
 
@@ -475,7 +475,7 @@ About this transcript: Recorded on a laptop carried around a working press room 
 
 [00:35:54] Nadia Rahman (Appliers): When you run one of tomorrow's jobs tonight, how does Mel know?
 
-[00:36:04] Ravi Singh: I I write on the list, done, R, and the time. And I put the docket in Shaz's in tray with the job.
+[00:36:04] Ravi Singh: I write on the list, done, R, and the time. And I put the docket in Shaz's in tray with the job.
 
 [00:36:13] Nadia Rahman (Appliers): And the quantity. If it was a part job.
 
@@ -545,11 +545,11 @@ About this transcript: Recorded on a laptop carried around a working press room 
 
 [00:42:16] Nadia Rahman (Appliers): So that's a third list. There's the Board in the office, Mel's list, and yours.
 
-[00:42:24] Shaz Doyle: Um, Mine's the only one that's right.
+[00:42:24] Shaz Doyle: Um, mine's the only one that's right.
 
 [00:42:31] Nadia Rahman (Appliers): I believe you. Tess told me you caught the wedding invitations in July.
 
-[00:42:39] Shaz Doyle: Wednesday the fourteenth of whatever it was. And and I thought, well, some people do, but then the RSVP date was after it. So I walked it into the office.
+[00:42:39] Shaz Doyle: Wednesday the fourteenth of whatever it was. And I thought, well, some people do, but then the RSVP date was after it. So I walked it into the office.
 
 [00:42:51] Nadia Rahman (Appliers): Do you read everything you cut?
 
@@ -617,7 +617,7 @@ About this transcript: Recorded on a laptop carried around a working press room 
 
 [00:47:22] Nadia Rahman (Appliers): Right. And that's where the eleven dockets were, last December? Jo told us about a box under the bench.
 
-[00:47:38] Shaz Doyle: That was different. That was the finished tray overflowing. I I put them in a paper box to carry in and then a delivery came and somebody put a carton on it. I found them when I did the stocktake. I've never heard the end of it.
+[00:47:38] Shaz Doyle: That was different. That was the finished tray overflowing. I put them in a paper box to carry in and then a delivery came and somebody put a carton on it. I found them when I did the stocktake. I've never heard the end of it.
 
 [00:47:58] Nadia Rahman (Appliers): It sounds like a completely reasonable thing to have happened.
 
@@ -755,7 +755,7 @@ About this transcript: Recorded on a laptop carried around a working press room 
 
 [00:56:19] Mel Kowalski: The list. On paper. On that clip.
 
-[00:56:25] Shaz Doyle: The docket. I I know it causes half the trouble. But I can read a docket from across the room, and it stays with the job. A screen doesn't sit on a trolley.
+[00:56:25] Shaz Doyle: The docket. I know it causes half the trouble. But I can read a docket from across the room, and it stays with the job. A screen doesn't sit on a trolley.
 
 [00:56:39] Mel Kowalski: Job numbers.
 

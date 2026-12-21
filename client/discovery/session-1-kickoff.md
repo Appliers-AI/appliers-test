@@ -53,7 +53,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:03:30] Saltbush Print: That's fine. Look, she'll complain about it but that's fine.
 
-[00:03:41] Nadia Rahman (Appliers): And and then the way we work after that, just so it's not a surprise. We don't go away for three months and come back with a big document. We'll come back to you quickly with something you can actually click on, even if it's rough, and you tell us what's wrong with it. And and it will be wrong in places. That's the point. I'd rather be wrong in week one than week ten.
+[00:03:41] Nadia Rahman (Appliers): And then the way we work after that, just so it's not a surprise. We don't go away for three months and come back with a big document. We'll come back to you quickly with something you can actually click on, even if it's rough, and you tell us what's wrong with it. And it will be wrong in places. That's the point. I'd rather be wrong in week one than week ten.
 
 [00:04:08] Saltbush Print: That suits me. The last people we talked to wanted to sell me a whole system and a twelve month contract before they'd even been out the back.
 
@@ -73,7 +73,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:05:02] Nadia Rahman (Appliers): No rush. Jo, while she does that, give me the two minute history. Okay, so how long's the business been here?
 
-[00:05:12] Saltbush Print: So Dad started it in ninety four. Vince. It was offset back then, two big presses, film, plates, the lot. I grew up sweeping this floor. I I went away and did other things, I was in events for about ten years, and then I came back in twenty nineteen when Dad's knees went, and I took over properly in twenty twenty. So, which was a great year to take over a print business.
+[00:05:12] Saltbush Print: So Dad started it in ninety four. Vince. It was offset back then, two big presses, film, plates, the lot. I grew up sweeping this floor. I went away and did other things, I was in events for about ten years, and then I came back in twenty nineteen when Dad's knees went, and I took over properly in twenty twenty. So, which was a great year to take over a print business.
 
 [00:05:37] Nadia Rahman (Appliers): Great timing.
 
@@ -83,7 +83,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:06:20] Saltbush Print: Two digital presses. The big one, which everyone just calls the big one, and the small one, which does envelopes and short stuff and gets used when the big one's down. Then out the back in finishing there's the guillotine, the folder, the laminator you can hear, a booklet maker, and a little creaser. And Shaz. Shaz is a piece of equipment as far as I'm concerned, the place does not run without her.
 
-[00:06:51] Nadia Rahman (Appliers): And and how many people all up?
+[00:06:51] Nadia Rahman (Appliers): And how many people all up?
 
 [00:06:56] Saltbush Print: Thirteen with the casuals. So there's me. In the front office there's Tess, Dev and Cam, and Pip who's our junior, she helps Cam three days. Like, on the floor there's Mel, she's the press lead, Ravi who does the late shift, Shaz in finishing and dispatch, and two casuals who come in when it's busy. Gus drives the van. Lena does the books Tuesdays and Thursdays. Is that thirteen? Me, Tess, Dev, Cam, Pip, Mel, Ravi, Shaz, two casuals, Gus, Lena. That's twelve.
 
@@ -101,7 +101,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:08:11] Nadia Rahman (Appliers): Perfect. So Jo was just giving me the lay of the land. Jo, who are your customers? Who rings up?
 
-[00:08:27] Jo Marchetti: It's a real mix, which is good and bad. So so hospitality's come back, cafes, restaurants, menus, loyalty cards, coasters. Then there's the arts lot, we do a lot for the little theatres around here, Wattle Theatre's a big one for us, programmes and posters and their season brochure. Bookshops. Northbank Books has been with us since Dad's day. Markets, school fetes, community groups, the choir. Real estate, there's an agency called Harcourt and Lane that does a brochure with us every single week. A couple of design studios who send us finished artwork and just want it printed properly. And then walk ins. People still walk in with a USB stick.
+[00:08:27] Jo Marchetti: It's a real mix, which is good and bad. So hospitality's come back, cafes, restaurants, menus, loyalty cards, coasters. Then there's the arts lot, we do a lot for the little theatres around here, Wattle Theatre's a big one for us, programmes and posters and their season brochure. Bookshops. Northbank Books has been with us since Dad's day. Markets, school fetes, community groups, the choir. Real estate, there's an agency called Harcourt and Lane that does a brochure with us every single week. A couple of design studios who send us finished artwork and just want it printed properly. And then walk ins. People still walk in with a USB stick.
 
 [00:09:06] Nadia Rahman (Appliers): Still?
 
@@ -117,13 +117,13 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:09:47] Ollie Tran (Appliers): Yep.
 
-[00:09:52] Nadia Rahman (Appliers): So so we're walking into the busy bit.
+[00:09:52] Nadia Rahman (Appliers): So we're walking into the busy bit.
 
 [00:09:58] Jo Marchetti: Look, you are walking into the busy bit. Which is partly why I rang. I do not want to go through another December like last December.
 
 [00:10:12] Nadia Rahman (Appliers): Okay, I want to come back to last December. Let me just get the shape first. A normal job, what's it worth? Ballpark.
 
-[00:10:24] Jo Marchetti: So, oh, it's all over the place. A box of business cards is ninety bucks. The the Wattle season brochure's eight or nine grand. If you made me pick a number, the average job's probably four hundred, four fifty.
+[00:10:24] Jo Marchetti: So, oh, it's all over the place. A box of business cards is ninety bucks. The Wattle season brochure's eight or nine grand. If you made me pick a number, the average job's probably four hundred, four fifty.
 
 [00:10:38] Nadia Rahman (Appliers): And turnaround?
 
@@ -207,7 +207,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:17:06] Nadia Rahman (Appliers): Ha. Okay. And what's on it?
 
-[00:17:13] Tess Okafor: One row per job. Every live job. Job number, customer, what it is, quantity, when it's due, whether the proof's okay, when it's going on the press, where it's up to, who's looking after it. And and a notes column that's turned into a bit of a diary.
+[00:17:13] Tess Okafor: One row per job. Every live job. Job number, customer, what it is, quantity, when it's due, whether the proof's okay, when it's going on the press, where it's up to, who's looking after it. And a notes column that's turned into a bit of a diary.
 
 [00:17:32] Ollie Tran (Appliers): Yeah.
 
@@ -241,13 +241,13 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:20:40] Jo Marchetti: That's how it's supposed to work.
 
-[00:20:46] Nadia Rahman (Appliers): That's how it's supposed to work. Okay. And and we will find out over the next week how much of that is how it does work. No offence.
+[00:20:46] Nadia Rahman (Appliers): That's how it's supposed to work. Okay. And we will find out over the next week how much of that is how it does work. No offence.
 
 [00:21:01] Jo Marchetti: None taken. That's why you're here.
 
 [00:21:05] Nadia Rahman (Appliers): So you said you don't want another December like last December. And when you rang me you mentioned something that happened a couple of weeks ago. Start with whichever one's fresher.
 
-[00:21:20] Jo Marchetti: The fresh one's the Friday before last. So, little Corella. It's a cafe on the corner, lovely people, Marco and his sister, they've been with us three or four years. They were changing their menu. Six hundred menus, A3 folded, on the nice textured stock, so not a cheap job.
+[00:21:20] Jo Marchetti: The fresh one's the Friday before last. So, Little Corella. It's a cafe on the corner, lovely people, Marco and his sister, they've been with us three or four years. They were changing their menu. Six hundred menus, A3 folded, on the nice textured stock, so not a cheap job.
 
 [00:21:35] Ollie Tran (Appliers): Yep.
 
@@ -269,7 +269,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:22:58] Nadia Rahman (Appliers): Say that again slowly for me.
 
-[00:23:04] Jo Marchetti: Marco approved a proof. Then he rang up and said, oh, can you just change the wording on the dinner section, we're not doing the lamb any more. So so Cam changed the dinner section. But but when Cam went back in to change the dinner section, he opened the wrong, he opened an older working file. One from before the prices were updated. So the new PDF had the dinner section right and the lunch price wrong.
+[00:23:04] Jo Marchetti: Marco approved a proof. Then he rang up and said, oh, can you just change the wording on the dinner section, we're not doing the lamb any more. So Cam changed the dinner section. But when Cam went back in to change the dinner section, he opened the wrong, he opened an older working file. One from before the prices were updated. So the new PDF had the dinner section right and the lunch price wrong.
 
 [00:23:38] Tess Okafor: It was version three. Marco approved version two. Version three is what got printed.
 
@@ -287,7 +287,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:24:48] Jo Marchetti: Mel sees it on her list, sees yes on the Board, sees a file in the press folder, and prints it. Which is exactly what I'd want her to do. I don't blame Mel for a second.
 
-[00:25:05] Nadia Rahman (Appliers): No. And and what did it cost you?
+[00:25:05] Nadia Rahman (Appliers): No. And what did it cost you?
 
 [00:25:12] Jo Marchetti: We reprinted the lot. So that's the eleven forty again, basically at cost, call it seven hundred in stock and clicks. We ran it Saturday morning, so that's Mel on overtime. I mean, I drove them over myself. And I took fifteen percent off his next order because I felt sick about it. So what's that, a bit over a thousand dollars and a Saturday. And Marco was very nice about it, which honestly made it worse.
 
@@ -323,7 +323,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:27:41] Tess Okafor: She's rung me three times in the last week. I don't mind. Well, I do mind. But I'd rather she rang.
 
-[00:27:57] Jo Marchetti: So so what I've done is I've moved the problem into Tess's evening and Mel's drive to work.
+[00:27:57] Jo Marchetti: So what I've done is I've moved the problem into Tess's evening and Mel's drive to work.
 
 [00:28:08] Nadia Rahman (Appliers): That's a very honest way to describe it.
 
@@ -333,7 +333,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:28:32] Tess Okafor: Tuesdays and Thursdays I finish at three thirty. School pickup, that's been my hours since I started.
 
-[00:28:41] Nadia Rahman (Appliers): So so on Tuesdays and Thursdays, who does the check?
+[00:28:41] Nadia Rahman (Appliers): So on Tuesdays and Thursdays, who does the check?
 
 [00:28:50] Tess Okafor: Dev's supposed to cover.
 
@@ -395,7 +395,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:33:41] Tess Okafor: Depends if he remembers to tell me.
 
-[00:33:47] Nadia Rahman (Appliers): Okay. So so the yes on the Board. If I'm reading the Board and I see yes, what do I actually know?
+[00:33:47] Nadia Rahman (Appliers): Okay. So the yes on the Board. If I'm reading the Board and I see yes, what do I actually know?
 
 [00:34:03] Tess Okafor: So, you know that at some point, one of us believed the customer was happy.
 
@@ -407,7 +407,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:34:23] Nadia Rahman (Appliers): I'm not trying to make it sound bad. It's really common. That one cell is being asked to carry a lot.
 
-[00:34:36] Tess Okafor: And and sometimes it says Y.
+[00:34:36] Tess Okafor: And sometimes it says Y.
 
 [00:34:39] Nadia Rahman (Appliers): What's the difference between yes and Y?
 
@@ -417,7 +417,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:35:10] Tess Okafor: I'm not joking. I asked him about it. He said the column's called proof okay, and the proof was okay, so he typed Y.
 
-[00:35:22] Nadia Rahman (Appliers): So so there's at least two meanings in that column. Customer approved, and file's ready.
+[00:35:22] Nadia Rahman (Appliers): So there's at least two meanings in that column. Customer approved, and file's ready.
 
 [00:35:30] Tess Okafor: And Mel reads it as a third thing. Mel reads it as, I'm allowed to print this.
 
@@ -425,7 +425,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:35:50] Ollie Tran (Appliers): Can I ask a quick one on that? When a new version of the PDF gets made after a yes. Is there anything, anywhere, that tells you the yes is now old? Like does the file name change, does anyone get an email?
 
-[00:36:08] Tess Okafor: The file name changes. Cam's good at that. It goes from, say, the job number dash v two, to the job number dash v three. So so if you looked at the file in the press folder and you looked at the email where the customer said yes and you compared them, you'd see it. But you have to go and look. Nothing tells you.
+[00:36:08] Tess Okafor: The file name changes. Cam's good at that. It goes from, say, the job number dash v two, to the job number dash v three. So if you looked at the file in the press folder and you looked at the email where the customer said yes and you compared them, you'd see it. But you have to go and look. Nothing tells you.
 
 [00:36:36] Ollie Tran (Appliers): And the Board doesn't have the version on it.
 
@@ -445,7 +445,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:37:59] Tess Okafor: Before last week? Yes. That would have printed, because somebody would've seen a reply and typed yes.
 
-[00:38:09] Nadia Rahman (Appliers): Okay. So so Jo, I'm going to gently push on your once or twice a year.
+[00:38:09] Nadia Rahman (Appliers): Okay. So Jo, I'm going to gently push on your once or twice a year.
 
 [00:38:21] Jo Marchetti: Yeah. I'm getting that feeling.
 
@@ -475,7 +475,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:40:31] Tess Okafor: In fairness that only happened once.
 
-[00:40:49] Jo Marchetti: It only happened once at that scale. But but Lena finds two or three a month that are late. Um, a docket that should've come back and didn't, or came back a fortnight after the job went out.
+[00:40:49] Jo Marchetti: It only happened once at that scale. But Lena finds two or three a month that are late. Um, a docket that should've come back and didn't, or came back a fortnight after the job went out.
 
 [00:41:09] Nadia Rahman (Appliers): Okay. So I'm hearing at least three different things. There's the proof and approval thing, where the wrong version gets printed. There's delivery, the right job going to the wrong place. And there's invoicing, the paper not coming back.
 
@@ -545,13 +545,13 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:46:49] Tess Okafor: Yes. The design studio. March.
 
-[00:46:53] Jo Marchetti: A studio we do a lot for said they'd never signed off a brochure. And they had, I'm sure they had. But but it was a phone call with Dev, and then an email that said, as discussed, go ahead, which didn't say what was discussed. I mean, Tess spent an hour in the inbox looking for something better.
+[00:46:53] Jo Marchetti: A studio we do a lot for said they'd never signed off a brochure. And they had, I'm sure they had. But it was a phone call with Dev, and then an email that said, as discussed, go ahead, which didn't say what was discussed. I mean, Tess spent an hour in the inbox looking for something better.
 
 [00:47:16] Tess Okafor: An hour and a half. And I couldn't find anything that actually named the file.
 
 [00:47:28] Jo Marchetti: So I wore it. We split the reprint with them. About six hundred dollars my end, and a very awkward lunch.
 
-[00:47:42] Nadia Rahman (Appliers): So so it's not only about printing the wrong thing. Even when you print the right thing, you can't always show why you thought it was right.
+[00:47:42] Nadia Rahman (Appliers): So it's not only about printing the wrong thing. Even when you print the right thing, you can't always show why you thought it was right.
 
 [00:48:01] Jo Marchetti: No. And I'd never thought of those as the same problem until you said it.
 
@@ -863,7 +863,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [01:12:56] Nadia Rahman (Appliers): Mm. It won't be stupid.
 
-[01:13:02] Jo Marchetti: A portal. A customer portal. So instead of us emailing a PDF and them emailing back got it thanks, they get a link, they log in, they see their proof, and there's a big green button that says approve. And when they press it, that's it, it's approved, that version, time stamped, done. And and it flows straight through to Mel.
+[01:13:02] Jo Marchetti: A portal. A customer portal. So instead of us emailing a PDF and them emailing back got it thanks, they get a link, they log in, they see their proof, and there's a big green button that says approve. And when they press it, that's it, it's approved, that version, time stamped, done. And it flows straight through to Mel.
 
 [01:13:18] Ollie Tran (Appliers): Mm.
 
@@ -889,7 +889,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [01:15:43] Jo Marchetti: We could make them.
 
-[01:15:49] Tess Okafor: We could make them. And then Bev rings me and says, love, I can't get in, can you just print it. And and I say yes, because it's a hundred and fifty flyers for a choir.
+[01:15:49] Tess Okafor: We could make them. And then Bev rings me and says, love, I can't get in, can you just print it. And I say yes, because it's a hundred and fifty flyers for a choir.
 
 [01:16:08] Nadia Rahman (Appliers): So that's the thing with a portal. It works beautifully for the customers who were already easy. And the ones who cause the trouble are the ones who won't use it. So you end up running two processes instead of one.
 
@@ -1005,7 +1005,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [01:24:55] Nadia Rahman (Appliers): Tess, quick one for you while I think of it, on the other things, so I've got them down properly. Delivery. Jo mentioned Christmas cards going to an old address.
 
-[01:25:08] Tess Okafor: So the delivery address is on the docket, from when the job was quoted. If the customer emails me three days later and says, actually can you send it to the new clinic, I change it in Docket Pro and I change it on the Board. But but the docket's already printed. It's a piece of paper in a sleeve out the back. So unless I walk out and write on it, Shaz is reading the old one.
+[01:25:08] Tess Okafor: So the delivery address is on the docket, from when the job was quoted. If the customer emails me three days later and says, actually can you send it to the new clinic, I change it in Docket Pro and I change it on the Board. But the docket's already printed. It's a piece of paper in a sleeve out the back. So unless I walk out and write on it, Shaz is reading the old one.
 
 [01:25:37] Nadia Rahman (Appliers): How often?
 
@@ -1013,7 +1013,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [01:25:53] Nadia Rahman (Appliers): Okay. And is any of the artwork sensitive? Do you ever have things you're not supposed to show anyone?
 
-[01:26:02] Jo Marchetti: Wattle's season. I mean, they announce in February and we've had the brochure since November, so that's under wraps. And and the real estate ones before a listing goes live. It's not state secrets. But I wouldn't want proofs floating around where any customer could see another customer's.
+[01:26:02] Jo Marchetti: Wattle's season. I mean, they announce in February and we've had the brochure since November, so that's under wraps. And the real estate ones before a listing goes live. It's not state secrets. But I wouldn't want proofs floating around where any customer could see another customer's.
 
 [01:26:22] Nadia Rahman (Appliers): Good to know, okay. Last thing. Jo, it's a Thursday in the middle of December. You walk in at eight. If this has worked, what do you see?
 
@@ -1041,7 +1041,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [01:28:25] Tess Okafor: Don't tidy it.
 
-[01:28:27] Nadia Rahman (Appliers): Please don't tidy it. I want to see it with the mess in. And a few days of the proofs inbox if you can, the real replies. And and Jo, if Dev can find that nightly export from Docket Pro, I'd love to see what's in it.
+[01:28:27] Nadia Rahman (Appliers): Please don't tidy it. I want to see it with the mess in. And a few days of the proofs inbox if you can, the real replies. And Jo, if Dev can find that nightly export from Docket Pro, I'd love to see what's in it.
 
 [01:28:47] Jo Marchetti: I'll ask him.
 

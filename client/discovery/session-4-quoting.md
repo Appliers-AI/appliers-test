@@ -33,7 +33,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:01:24] Nadia Rahman (Appliers): Fine. Mm. Thursday you showed me one quote going through Docket Pro. Today I'd like the whole picture. What kinds of things do you quote, and how long does each kind take you?
 
-[00:01:43] Dev Patel: Okay. So so I think of it as three piles. The first pile is the simple stuff, business cards, flyers, posters, postcards. Um, standard sizes, standard stocks. That's about forty percent of what comes in, and each one's five minutes. Docket Pro's number, check it against my spreadsheet, nudge it, send it.
+[00:01:43] Dev Patel: Okay. So I think of it as three piles. The first pile is the simple stuff, business cards, flyers, posters, postcards. Um, standard sizes, standard stocks. That's about forty percent of what comes in, and each one's five minutes. Docket Pro's number, check it against my spreadsheet, nudge it, send it.
 
 [00:01:59] Ollie Tran (Appliers): Right.
 
@@ -55,7 +55,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:03:43] Dev Patel: That sounds right. It's half my week. The other half's my accounts and the outwork and people walking up to my desk.
 
-[00:03:54] Nadia Rahman (Appliers): And and how fast do you try to get a quote back?
+[00:03:54] Nadia Rahman (Appliers): And how fast do you try to get a quote back?
 
 [00:03:59] Dev Patel: Simple ones, same day. I try for two hours. Because if somebody's asking for five hundred flyers and I'm not back to them in two hours, they've gone online and ordered them from one of the big web printers. They've got a price on their screen in thirty seconds.
 
@@ -77,7 +77,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:05:34] Nadia Rahman (Appliers): So is there a list anywhere of quotes that are out and haven't been answered?
 
-[00:05:42] Dev Patel: Yeah, docket Pro's got a report. Open quotes. I ran it for you this morning, actually. It's four hundred and twelve lines.
+[00:05:42] Dev Patel: Yeah, Docket Pro's got a report. Open quotes. I ran it for you this morning, actually. It's four hundred and twelve lines.
 
 [00:05:54] Nadia Rahman (Appliers): Four hundred and twelve open quotes.
 
@@ -111,7 +111,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:08:42] Dev Patel: So I counted October for her. Two hundred and ninety four quotes went out. A hundred and sixty three turned into jobs. So that's fifty five percent.
 
-[00:08:56] Nadia Rahman (Appliers): So so a hundred and thirty one didn't.
+[00:08:56] Nadia Rahman (Appliers): So a hundred and thirty one didn't.
 
 [00:09:04] Dev Patel: To be fair, a hundred and thirty one didn't.
 
@@ -175,7 +175,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:13:31] Nadia Rahman (Appliers): Then in a fortnight we'd have a number that somebody actually counted.
 
-[00:13:41] Dev Patel: And and if the number's good?
+[00:13:41] Dev Patel: And if the number's good?
 
 [00:13:46] Nadia Rahman (Appliers): Mm. Then Jo can weigh it against everything else, like for like. When does quoting go quiet?
 
@@ -211,7 +211,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:16:06] Jo Marchetti: Well, that's annoying.
 
-[00:16:10] Nadia Rahman (Appliers): I'm not going to solve that today. It's it's a pricing decision and it's yours. I just wanted you to hear it out loud.
+[00:16:10] Nadia Rahman (Appliers): I'm not going to solve that today. It's a pricing decision and it's yours. I just wanted you to hear it out loud.
 
 [00:16:23] Jo Marchetti: I've heard it. I'm writing it down. I seem to do a lot of writing things down when you're around.
 
@@ -225,7 +225,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:17:10] Ollie Tran (Appliers): Right.
 
-[00:17:15] Nadia Rahman (Appliers): And and how do you track them?
+[00:17:15] Nadia Rahman (Appliers): And how do you track them?
 
 [00:17:18] Dev Patel: In a notebook.
 
@@ -273,7 +273,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:21:06] Nadia Rahman (Appliers): Good. And the other one. Cam's technical fixes. A new file after approval.
 
-[00:21:13] Jo Marchetti: Same answer. I said everything goes back to the customer and then Tess told me nobody's doing it. I rang Cam on Friday. He walked me through a bleed fix on his screen and honestly, I couldn't see the difference, and neither would a customer. So so I don't want those going back. But I also couldn't have told the difference between that and what he did to the menus, just from the file name.
+[00:21:13] Jo Marchetti: Same answer. I said everything goes back to the customer and then Tess told me nobody's doing it. I rang Cam on Friday. He walked me through a bleed fix on his screen and honestly, I couldn't see the difference, and neither would a customer. So I don't want those going back. But I also couldn't have told the difference between that and what he did to the menus, just from the file name.
 
 [00:21:39] Nadia Rahman (Appliers): So?
 
@@ -307,7 +307,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:24:03] Nadia Rahman (Appliers): Can I see?
 
-[00:24:07] Dev Patel: So. Harcourt and Lane, office manager approves, agents don't, but agents will ring about their own photo. Northbank, Anneke, nobody else. So studio Halloran, whoever sent the job, but copy in the studio manager. The physio, Hannah, and she'll change her mind at least once. Wattle, whoever the producer is this season, not marketing.
+[00:24:07] Dev Patel: So. Harcourt and Lane, office manager approves, agents don't, but agents will ring about their own photo. Northbank, Anneke, nobody else. So Studio Halloran, whoever sent the job, but copy in the studio manager. The physio, Hannah, and she'll change her mind at least once. Wattle, whoever the producer is this season, not marketing.
 
 [00:24:28] Nadia Rahman (Appliers): Not marketing.
 
@@ -325,7 +325,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:25:21] Dev Patel: One contact, and they're the approver, most customers are one person.
 
-[00:25:26] Ollie Tran (Appliers): Okay. So so it's forty-odd exceptions, not four hundred.
+[00:25:26] Ollie Tran (Appliers): Okay. So it's forty-odd exceptions, not four hundred.
 
 [00:25:30] Dev Patel: Yeah. It's the regulars that are complicated. The one offs are easy.
 
@@ -347,7 +347,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:26:46] Nadia Rahman (Appliers): So between nine at night and seven in the morning, you know and nobody else does.
 
-[00:26:54] Dev Patel: And and Mel starts at six. Yeah. Um, I can see where you're going. It's it's usually fine because she does mine later.
+[00:26:54] Dev Patel: And Mel starts at six. Yeah. Um, I can see where you're going. It's usually fine because she does mine later.
 
 [00:27:02] Nadia Rahman (Appliers): Usually. Jo, you look like you want to say something.
 

@@ -8,7 +8,7 @@ Commands to run it from a fresh clone, anything we need to install first, and ro
 
 ## What you heard
 
-The findings from the client material that most shaped what you built. For each, where it came from (e.g. `session 2, 00:41:10` or `board-export.csv, SP-242`), and whether it's something the client does today, something they asked for, your own idea, or something nobody has decided yet.
+The findings from the client material that most shaped what you built. For each, where it came from (e.g. `session 2, 00:42:30` or `board-export.csv, SP-217`), and whether it's something the client does today, something they asked for, your own idea, or something nobody has decided yet.
 
 | What | Where it came from | Does today / asked for / my idea / undecided |
 | --- | --- | --- |

@@ -69,7 +69,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:03:43] Nadia Rahman (Appliers): Jo told us about January.
 
-[00:03:47] Lena Brandt: January I found eleven. I'd had a feeling over December that the invoicing was light for how busy everyone said it was. So so in January I took Dev's nightly file, the export, and I went down it line by line against Xero. Anything that had a due date more than a fortnight old and no invoice, I went and asked about.
+[00:03:47] Lena Brandt: January I found eleven. I'd had a feeling over December that the invoicing was light for how busy everyone said it was. So in January I took Dev's nightly file, the export, and I went down it line by line against Xero. Anything that had a due date more than a fortnight old and no invoice, I went and asked about.
 
 [00:04:10] Ollie Tran (Appliers): Right.
 
@@ -111,9 +111,9 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:07:09] Nadia Rahman (Appliers): Right. So the same piece of paper that tells Shaz what to do is also the only thing that tells you to send a bill.
 
-[00:07:21] Lena Brandt: Yes. It's it's one object doing two jobs, and it can only be in one room.
+[00:07:21] Lena Brandt: Yes. It's one object doing two jobs, and it can only be in one room.
 
-[00:07:29] Nadia Rahman (Appliers): That's that's a very neat way to put it.
+[00:07:29] Nadia Rahman (Appliers): That's a very neat way to put it.
 
 [00:07:33] Nadia Rahman (Appliers): Can I stay on part deliveries for a minute? Because they've come up in every session. When somebody takes fifty now and four hundred and fifty later. If you did invoice the fifty, what would you charge for it?
 
@@ -131,7 +131,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:08:58] Lena Brandt: Then Cam's done a second round of artwork as well, and that's not on the quote either.
 
-[00:09:09] Nadia Rahman (Appliers): So a split job costs you a second setup, sometimes a second round of artwork, and a delay on the whole invoice. And and none of it's visible.
+[00:09:09] Nadia Rahman (Appliers): So a split job costs you a second setup, sometimes a second round of artwork, and a delay on the whole invoice. And none of it's visible.
 
 [00:09:21] Lena Brandt: None of it's visible, because on paper it's still one job for five hundred at the price Dev quoted.
 
@@ -189,7 +189,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:14:00] Nadia Rahman (Appliers): So what's in there? Since the first of July, say.
 
-[00:14:06] Lena Brandt: Since the first of July. I've got it open. Eight entries. July, wedding invitations, a hundred and eighty. August, Harcourt and Lane, the brochure, two thousand three hundred, that was the trade printer's rush invoice. August again, a set of business cards with a name spelt wrong, ninety five. September, a school newsletter with the wrong date for the concert, three hundred and ten. September, loyalty cards printed on the wrong stock, two hundred and twenty. October, posters for one of the markets, a hundred and forty. October, the cafe menus, which is nine hundred and ten so far, I haven't put the discount through yet. And and a line for courier redirects, where something's gone to the wrong address, that's a hundred and fifty across the four months.
+[00:14:06] Lena Brandt: Since the first of July. I've got it open. Eight entries. July, wedding invitations, a hundred and eighty. August, Harcourt and Lane, the brochure, two thousand three hundred, that was the trade printer's rush invoice. August again, a set of business cards with a name spelt wrong, ninety five. September, a school newsletter with the wrong date for the concert, three hundred and ten. September, loyalty cards printed on the wrong stock, two hundred and twenty. October, posters for one of the markets, a hundred and forty. October, the cafe menus, which is nine hundred and ten so far, I haven't put the discount through yet. And a line for courier redirects, where something's gone to the wrong address, that's a hundred and fifty across the four months.
 
 [00:14:59] Nadia Rahman (Appliers): And the total?
 
@@ -205,7 +205,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:15:35] Nadia Rahman (Appliers): Lena, do you know why each of those happened? Not in detail, just, what kind of thing.
 
-[00:15:42] Lena Brandt: I write a line on each. So. The the wedding invitations, wrong date, customer had sent a correction. Harcourt, wrong photo, nobody checked. Business cards, the customer said they'd sent the right spelling, and they had, it was in a second email. School newsletter, the customer approved it and then sent a change, and we printed the one before the change. Market posters, same thing. Menus, you know about. So that's six where what got printed wasn't the last thing the customer asked for.
+[00:15:42] Lena Brandt: I write a line on each. So. The wedding invitations, wrong date, customer had sent a correction. Harcourt, wrong photo, nobody checked. Business cards, the customer said they'd sent the right spelling, and they had, it was in a second email. School newsletter, the customer approved it and then sent a change, and we printed the one before the change. Market posters, same thing. Menus, you know about. So that's six where what got printed wasn't the last thing the customer asked for.
 
 [00:16:16] Ollie Tran (Appliers): Mm-hm.
 
@@ -305,7 +305,7 @@ About this transcript: This is the automatic transcript from the call recording.
 
 [00:24:14] Lena Brandt: With what quantity?
 
-[00:24:17] Jo Marchetti: The the quantity on the job.
+[00:24:17] Jo Marchetti: The quantity on the job.
 
 [00:24:22] Lena Brandt: And if it's a part delivery? Or Mel ran short? Or it went in the van and there's no courier booking?
 

@@ -50,10 +50,10 @@ As a rough guide: 40 minutes reading and deciding, an hour and a quarter buildin
 
 ## What to send
 
-- Your code, as a link to a private repo or a zip. Work in your own copy of this repo.
+- Your code, as a link to a private repo (ask us who to give access to) or a zip. Work in your own copy of this repo.
 - A screen recording of about 5 minutes, with your voice. One take is fine. Talk to Jo and her team as if they were on the call, and use your product with their real jobs. Show them a job that can go ahead and one where somebody has to act. Tell them what you're keeping the same and what you're changing, show what the late call changed, and finish with one question whose answer would change what you build next. Any screen recorder is fine and the camera's optional.
 - `NOTES.md`, with a few lines under each heading in [the notes template](fde-notes-template.md).
-- Your AI log. An export of your main chat or agent sessions as they happened. If your tools won't export, paste your main prompts into `AI-LOG.md` with a line on what you did with each answer. Don't tidy it up, we're not marking the writing.
+- Your AI log. An export of your main chat or agent sessions as they happened. If your tools won't export, paste your main prompts into `AI-LOG.md` with a line on what you did with each answer. Don't tidy it up, we're not marking the writing. Do take out any passwords, API keys or anything personal.
 
 Send them to whoever sent you this, and please keep your copy private.
 

@@ -10,6 +10,8 @@ Saltbush Print is a made-up print shop in Melbourne's inner north with about a d
 
 Everything we've got is in [`client/`](../client/README.md), so start with [client/README.md](../client/README.md). There are five discovery transcripts (about 35,000 words, straight from the recorder and not cleaned up), Jo's answers to our systems questionnaire, some documents they gave us, and exports from their systems taken at 3 pm on a Thursday.
 
+That's a lot to read, and we don't expect you to read every word in three hours. Put your time into sessions 1 to 3, which cover how jobs get approved and what happens at the press. Sessions 4 and 5 are mostly quoting and accounts, so skim or search those. AI is a good way to find your way around all of it, just check the bits you rely on.
+
 ## Your brief
 
 Nadia runs the engagement. She's done the discovery sessions and agreed with the client what gets built first. This is the note she left you:
@@ -57,10 +59,10 @@ Roughly, we'd expect 45 minutes reading and working out the jobs, an hour and a 
 
 ## What to send
 
-- Your code, as a link to a private repo or a zip
+- Your code, as a link to a private repo (ask us who to give access to) or a zip
 - The recording (any screen recorder, camera optional, one take is fine)
 - `NOTES.md`, using [the notes template](associate-fde-notes-template.md). A few lines per section.
-- Your AI log. An export of your main chat or agent sessions as they happened. If your tools won't export, paste your main prompts into `AI-LOG.md` with a line on what you did with each answer. Don't tidy it up, we're not marking the writing.
+- Your AI log. An export of your main chat or agent sessions as they happened. If your tools won't export, paste your main prompts into `AI-LOG.md` with a line on what you did with each answer. Don't tidy it up, we're not marking the writing. Do take out any passwords, API keys or anything personal.
 
 Send them to whoever sent you this.
 

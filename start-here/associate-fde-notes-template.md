@@ -8,7 +8,7 @@ Commands to run it from a fresh copy, anything we need to install first, and rou
 
 ## Friday's jobs
 
-Pick the five jobs that took you the most thinking. For each one: what Mel sees, why, and where that came from (e.g. `session 2, 00:41:10` or `board-export.csv, SP-242`).
+Pick the five jobs that took you the most thinking. For each one: what Mel sees, why, and where that came from (e.g. `session 2, 00:42:30` or `board-export.csv, SP-217`).
 
 | Job | What Mel sees | Why | Where it came from |
 | --- | --- | --- | --- |
