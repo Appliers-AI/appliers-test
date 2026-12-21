@@ -1,6 +1,6 @@
 # Saltbush Floor (WhatsApp group)
 
-**Thursday 12 November 2026, messages up to 3:00 pm.** Photos are described in brackets.
+Thursday 12 November 2026, up to 3 pm. Photos are described in brackets.
 
 | Time | From | Message |
 | --- | --- | --- |
